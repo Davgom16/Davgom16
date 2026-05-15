@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm David Gomez
 
-<!--
-**Davgom16/Davgom16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Full-Stack Developer based in Dublin, Ireland.
 
-Here are some ideas to get you started:
+## Technologies
+- JavaScript
+- HTML/CSS
+- SQL
+- Python
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Higher Diploma in Computer Science
+- Building Full-Stack projects
+- Looking for Junior Developer opportunities
